@@ -59,7 +59,13 @@
   }
 
   // src/WebviewController/transformView/transformView.ts
-  var currentTransform = { x: 0, y: 0, scale: 1 };
+  var INITIAL_OFFSET_X = 12;
+  var INITIAL_OFFSET_Y = 52;
+  var currentTransform = {
+    x: INITIAL_OFFSET_X,
+    y: INITIAL_OFFSET_Y,
+    scale: 1
+  };
   var persistStateCallback;
   var layoutPositions = /* @__PURE__ */ new Map();
   function setTransformPersistStateCallback(callback) {
@@ -83,7 +89,7 @@
     layoutPositions = positions;
   }
   function resetView() {
-    setTransform({ x: 0, y: 0, scale: 1 });
+    setTransform({ x: INITIAL_OFFSET_X, y: INITIAL_OFFSET_Y, scale: 1 });
   }
   function centerOnNode(nodeId) {
     const pos = getLayoutPosition(nodeId);
@@ -320,7 +326,7 @@
     historyChangeCallback?.();
     persistStateCallback3?.();
   }
-  function undo() {
+  function undoVM() {
     if (!canUndo()) {
       return false;
     }
@@ -328,7 +334,7 @@
     applyHistoryEntry();
     return true;
   }
-  function redo() {
+  function redoVM() {
     if (!canRedo()) {
       return false;
     }
@@ -990,12 +996,12 @@ Click: open source`;
 
   // src/WebviewController/interaction/buttonInteraction/historyButton.ts
   function handleUndoClick() {
-    if (undo()) {
+    if (undoVM()) {
       renderViewport(false);
     }
   }
   function handleRedoClick() {
-    if (redo()) {
+    if (redoVM()) {
       renderViewport(false);
     }
   }

@@ -6,7 +6,18 @@ export interface Transform {
   scale: number;
 }
 
-let currentTransform: Transform = { x: 0, y: 0, scale: 1 };
+/**
+ * 初期表示時にグラフを配置する原点のオフセット。
+ * 左上の Undo / Redo ボタンや右上の Info タブとグラフが重ならないようにするための余白。
+ */
+const INITIAL_OFFSET_X = 12;
+const INITIAL_OFFSET_Y = 52;
+
+let currentTransform: Transform = {
+  x: INITIAL_OFFSET_X,
+  y: INITIAL_OFFSET_Y,
+  scale: 1,
+};
 let persistStateCallback: (() => void) | undefined;
 let layoutPositions: Map<string, { x: number; y: number }> = new Map(); // ノードIDから、そのノードの描画位置を引くためのMap
 
@@ -39,11 +50,13 @@ export function setLayoutPositions(positions: Map<string, { x: number; y: number
 }
 
 /**
- * ビューポート変換を初期状態（原点・等倍）に戻して SVG に反映する。
+ * ビューポート変換を初期状態（等倍）に戻して SVG に反映する。
  * 再描画完了直後や Reset ボタン押下時に呼ばれる。
+ *
+ * 原点そのものではなく、上下左右のオーバーレイ UI を避けた位置に配置する。
  */
 export function resetView(): void {
-  setTransform({ x: 0, y: 0, scale: 1 });
+  setTransform({ x: INITIAL_OFFSET_X, y: INITIAL_OFFSET_Y, scale: 1 });
 }
 
 /**
