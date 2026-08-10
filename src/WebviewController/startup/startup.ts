@@ -58,6 +58,9 @@ import {
   handleWindowKeyDownForContextMenu,
 } from '../interaction/graphInteraction/nodeContextMenu';
 import {
+  handleWindowKeyDownForRedoUndo
+} from '../interaction/graphInteraction/viewportInteraction';
+import {
   handleInfoTreeFileClick,
   handleInfoTreeNodeClick,
   handleInfoTreeNodeNameClick,
@@ -145,6 +148,12 @@ contextMenuIncoming.addEventListener('click', handleContextMenuIncomingClick);
 contextMenuShowPathToRoot.addEventListener('click', handleContextMenuShowPathToRootClick);
 window.addEventListener('click', handleWindowClickForContextMenu);
 window.addEventListener('keydown', handleWindowKeyDownForContextMenu);
+
+// ビューポートイベント
+// 第 3 引数の true はキャプチャフェーズでの登録指定。ここだけ他の window ハンドラと書き方が異なる。
+// バブリングフェーズだと、グラフの Undo/Redo と同時にブラウザ標準の入力欄 Undo/Redo も走り、
+// 検索ボックスの内容が巻き戻ってフォーカスまで奪われるため、入力欄へ届く前に捕まえる必要がある。
+window.addEventListener('keydown', handleWindowKeyDownForRedoUndo, true);
 
 // フォルダ左クリックイベント
 viewport.addEventListener('click', handleFolderClick);

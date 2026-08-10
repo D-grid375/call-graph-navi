@@ -1347,6 +1347,31 @@ Click: open source`;
     renderViewport(false);
   }
 
+  // src/WebviewController/interaction/graphInteraction/viewportInteraction.ts
+  function handleWindowKeyDownForRedoUndo(event) {
+    if (isTextInputTarget(event)) {
+      return;
+    }
+    if (event.ctrlKey && event.key === "z") {
+      suppressBrowserUndoRedo(event);
+      handleUndoClick();
+    } else if (event.ctrlKey && event.key === "y" || event.ctrlKey && event.shiftKey && event.key === "Z") {
+      suppressBrowserUndoRedo(event);
+      handleRedoClick();
+    }
+  }
+  function isTextInputTarget(event) {
+    const target = event.target;
+    if (!(target instanceof Element)) {
+      return false;
+    }
+    return target.closest("input, textarea") !== null;
+  }
+  function suppressBrowserUndoRedo(event) {
+    event.preventDefault();
+    event.stopPropagation();
+  }
+
   // src/WebviewController/interaction/infoInteraction.ts
   var expanded = false;
   function handleInfoTreeToggle() {
@@ -1697,6 +1722,7 @@ Click: open source`;
   contextMenuShowPathToRoot.addEventListener("click", handleContextMenuShowPathToRootClick);
   window.addEventListener("click", handleWindowClickForContextMenu);
   window.addEventListener("keydown", handleWindowKeyDownForContextMenu);
+  window.addEventListener("keydown", handleWindowKeyDownForRedoUndo, true);
   viewport.addEventListener("click", handleFolderClick);
   viewport.addEventListener("click", handleNodeRemoveClick);
   infoToggle.addEventListener("click", handleInfoTreeToggle);
