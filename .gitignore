@@ -3,3 +3,6 @@ docs
 tsconfig.extension.json
 tsconfig.graph.json
 tsconfig.json
+tsconfig.test.json
+out-test
+node_modules
