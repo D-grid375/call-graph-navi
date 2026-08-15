@@ -1,0 +1,55 @@
+name: CI
+
+# main への push と、main 宛の Pull Request で実行する
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+# 同一ブランチで新しい push があれば、実行中の古いジョブを打ち切る
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: リポジトリを取得
+        uses: actions/checkout@v4
+
+      - name: Node.js をセットアップ
+        uses: actions/setup-node@v4
+        with:
+          # package-lock.json をキーに node_modules をキャッシュする
+          node-version: '20'
+          cache: 'npm'
+
+      - name: 依存関係をインストール
+        # npm install ではなく npm ci を使う。
+        # package-lock.json と完全に一致する構成を再現し、lock ファイルを書き換えない
+        run: npm ci
+
+      - name: 型チェック
+        run: npm run typecheck
+
+      - name: テスト
+        run: npm test
+
+      - name: ビルド
+        run: npm run build
+
+      - name: ビルド成果物がコミット済みの内容と一致するか検証
+        # media/graph.js と out/extension.js はリポジトリにコミットされているため、
+        # ソース変更後にビルドし忘れると実際の配布物と乖離する。
+        # CI でビルドし直して差分が出たらエラーにする。
+        #
+        # 改行コードを無視して比較する（-w）。開発は Windows、CI は Linux のため、
+        # CRLF / LF の違いだけで誤検知するのを防ぐ
+        run: |
+          if ! git diff --exit-code --ignore-cr-at-eol -- media/graph.js out/extension.js; then
+            echo "::error::ビルド成果物が最新ではありません。'npm run build' を実行してコミットしてください"
+            exit 1
+          fi

@@ -1,0 +1,10 @@
+# 改行コードをリポジトリ上で LF に統一する。
+#
+# Windows と CI（Linux）でビルドした成果物を比較するため、
+# 改行コードが環境で揺れると差分が出て誤検知になる。
+* text=auto eol=lf
+
+# バイナリは変換しない
+*.png binary
+*.gif binary
+*.vsix binary
