@@ -1,0 +1,260 @@
+<g id="viewport" transform="translate(12,52) scale(1)">
+<g class="file-group" data-file-path="c:\dev\tetris_src\drv\I2C\I2C_ops.c">
+<rect x="1129.5" y="666" width="633.25" height="92">
+</rect>
+<text x="1139.5" y="682" dominant-baseline="middle">I2C_ops.c</text>
+</g>
+<g class="file-group" data-file-path="c:\dev\tetris_src\mid\SH1107\SH1107_ctrl.c">
+<rect x="1117" y="312" width="755.25" height="298">
+</rect>
+<g class="file-remove-button" data-file-path="c:\dev\tetris_src\mid\SH1107\SH1107_ctrl.c">
+<rect x="1125" y="320" width="16" height="16">
+</rect>
+<text x="1133" y="328" text-anchor="middle" dominant-baseline="middle">×</text>
+</g>
+<text x="1149" y="328" dominant-baseline="middle">SH1107_ctrl.c</text>
+</g>
+<g class="file-group" data-file-path="c:\dev\tetris_src\app\display_stick\display_stick.c">
+<rect x="20" y="312" width="220" height="92">
+</rect>
+<g class="file-remove-button" data-file-path="c:\dev\tetris_src\app\display_stick\display_stick.c">
+<rect x="28" y="320" width="16" height="16">
+</rect>
+<text x="36" y="328" text-anchor="middle" dominant-baseline="middle">×</text>
+</g>
+<text x="52" y="328" dominant-baseline="middle">display_stick.c</text>
+</g>
+<g class="file-group" data-file-path="c:\dev\tetris_src\app\tetris\tetris_display_ctrl.c">
+<rect x="260" y="312" width="837" height="92">
+</rect>
+<g class="file-remove-button" data-file-path="c:\dev\tetris_src\app\tetris\tetris_display_ctrl.c">
+<rect x="268" y="320" width="16" height="16">
+</rect>
+<text x="276" y="328" text-anchor="middle" dominant-baseline="middle">×</text>
+</g>
+<text x="292" y="328" dominant-baseline="middle">tetris_display_ctrl.c</text>
+</g>
+<g class="file-group" data-file-path="c:\dev\tetris_src\app\tetris\tetris_main.c">
+<rect x="342.25" y="164" width="633.75" height="92">
+</rect>
+<g class="file-remove-button" data-file-path="c:\dev\tetris_src\app\tetris\tetris_main.c">
+<rect x="350.25" y="172" width="16" height="16">
+</rect>
+<text x="358.25" y="180" text-anchor="middle" dominant-baseline="middle">×</text>
+</g>
+<text x="374.25" y="180" dominant-baseline="middle">tetris_main.c</text>
+</g>
+<g class="file-group" data-file-path="c:\dev\tetris_src\main.c">
+<rect x="614" y="16" width="1039.75" height="92">
+</rect>
+<g class="file-remove-button" data-file-path="c:\dev\tetris_src\main.c">
+<rect x="622" y="24" width="16" height="16">
+</rect>
+<text x="630" y="32" text-anchor="middle" dominant-baseline="middle">×</text>
+</g>
+<text x="646" y="32" dominant-baseline="middle">main.c</text>
+</g>
+<g class="file-group" data-file-path="c:\dev\tetris_src\mid\SH1107\SH1107_init.c">
+<rect x="1527.25" y="164" width="213" height="92">
+</rect>
+<g class="file-remove-button" data-file-path="c:\dev\tetris_src\mid\SH1107\SH1107_init.c">
+<rect x="1535.25" y="172" width="16" height="16">
+</rect>
+<text x="1543.25" y="180" text-anchor="middle" dominant-baseline="middle">×</text>
+</g>
+<text x="1559.25" y="180" dominant-baseline="middle">SH1107_init.c</text>
+</g>
+<g class="func-node root" data-node-id="c:\dev\tetris_src\drv\I2C\I2C_ops.c::I2C_read_TX_abrt(I2C_ch_t ch)::149:0" data-file-path="c:\dev\tetris_src\drv\I2C\I2C_ops.c">
+<rect x="1313.25" y="700" width="136" height="28">
+</rect>
+<text x="1381.25" y="718" text-anchor="middle">I2C_read_TX_abrt</text>
+</g>
+<g class="func-node" data-node-id="c:\dev\tetris_src\mid\SH1107\SH1107_ctrl.c::SH1107_display_bitmap_data(bitmap_128_t bitmap)::79:0" data-file-path="c:\dev\tetris_src\mid\SH1107\SH1107_ctrl.c">
+<rect x="1268.25" y="464" width="226" height="28">
+</rect>
+<text x="1391.25" y="482" text-anchor="middle">SH1107_display_bitmap_data</text>
+<g class="node-remove-button" data-node-id="c:\dev\tetris_src\mid\SH1107\SH1107_ctrl.c::SH1107_display_bitmap_data(bitmap_128_t bitmap)::79:0">
+<rect x="1276.25" y="472" width="12" height="12">
+</rect>
+<text x="1282.25" y="478" text-anchor="middle" dominant-baseline="middle">×</text>
+</g>
+</g>
+<g class="func-node" data-node-id="c:\dev\tetris_src\app\display_stick\display_stick.c::DISPLAY_STICK_main()::29:0" data-file-path="c:\dev\tetris_src\app\display_stick\display_stick.c">
+<rect x="45" y="346" width="170" height="28">
+</rect>
+<text x="140" y="364" text-anchor="middle">DISPLAY_STICK_main</text>
+<g class="node-remove-button" data-node-id="c:\dev\tetris_src\app\display_stick\display_stick.c::DISPLAY_STICK_main()::29:0">
+<rect x="53" y="354" width="12" height="12">
+</rect>
+<text x="59" y="360" text-anchor="middle" dominant-baseline="middle">×</text>
+</g>
+</g>
+<g class="func-node" data-node-id="c:\dev\tetris_src\app\tetris\tetris_display_ctrl.c::tetris_display_waiting_start()::50:0" data-file-path="c:\dev\tetris_src\app\tetris\tetris_display_ctrl.c">
+<rect x="285" y="346" width="240" height="28">
+</rect>
+<text x="415" y="364" text-anchor="middle">tetris_display_waiting_start</text>
+<g class="node-remove-button" data-node-id="c:\dev\tetris_src\app\tetris\tetris_display_ctrl.c::tetris_display_waiting_start()::50:0">
+<rect x="293" y="354" width="12" height="12">
+</rect>
+<text x="299" y="360" text-anchor="middle" dominant-baseline="middle">×</text>
+</g>
+</g>
+<g class="func-node" data-node-id="c:\dev\tetris_src\app\tetris\tetris_main.c::TETRIS_main(TETRIS_input_parameter_t * input_handler)::60:0" data-file-path="c:\dev\tetris_src\app\tetris\tetris_main.c">
+<rect x="611" y="198" width="121" height="28">
+</rect>
+<text x="681.5" y="216" text-anchor="middle">TETRIS_main</text>
+<g class="node-remove-button" data-node-id="c:\dev\tetris_src\app\tetris\tetris_main.c::TETRIS_main(TETRIS_input_parameter_t * input_handler)::60:0">
+<rect x="619" y="206" width="12" height="12">
+</rect>
+<text x="625" y="212" text-anchor="middle" dominant-baseline="middle">×</text>
+</g>
+</g>
+<g class="func-node" data-node-id="c:\dev\tetris_src\main.c::main(void)::42:0" data-file-path="c:\dev\tetris_src\main.c">
+<rect x="1039.5" y="50" width="100" height="28">
+</rect>
+<text x="1099.5" y="68" text-anchor="middle">main</text>
+<g class="node-remove-button" data-node-id="c:\dev\tetris_src\main.c::main(void)::42:0">
+<rect x="1047.5" y="58" width="12" height="12">
+</rect>
+<text x="1053.5" y="64" text-anchor="middle" dominant-baseline="middle">×</text>
+</g>
+</g>
+<g class="func-node" data-node-id="c:\dev\tetris_src\app\tetris\tetris_display_ctrl.c::tetris_display_ctrl_in_game(tetris_compute_state_t * compute_state_ptr)::83:0" data-file-path="c:\dev\tetris_src\app\tetris\tetris_display_ctrl.c">
+<rect x="555" y="346" width="233" height="28">
+</rect>
+<text x="681.5" y="364" text-anchor="middle">tetris_display_ctrl_in_game</text>
+<g class="node-remove-button" data-node-id="c:\dev\tetris_src\app\tetris\tetris_display_ctrl.c::tetris_display_ctrl_in_game(tetris_compute_state_t * compute_state_ptr)::83:0">
+<rect x="563" y="354" width="12" height="12">
+</rect>
+<text x="569" y="360" text-anchor="middle" dominant-baseline="middle">×</text>
+</g>
+</g>
+<g class="func-node" data-node-id="c:\dev\tetris_src\app\tetris\tetris_display_ctrl.c::tetris_display_waiting_restart()::107:0" data-file-path="c:\dev\tetris_src\app\tetris\tetris_display_ctrl.c">
+<rect x="818" y="346" width="254" height="28">
+</rect>
+<text x="955" y="364" text-anchor="middle">tetris_display_waiting_restart</text>
+<g class="node-remove-button" data-node-id="c:\dev\tetris_src\app\tetris\tetris_display_ctrl.c::tetris_display_waiting_restart()::107:0">
+<rect x="826" y="354" width="12" height="12">
+</rect>
+<text x="832" y="360" text-anchor="middle" dominant-baseline="middle">×</text>
+</g>
+</g>
+<g class="func-node" data-node-id="c:\dev\tetris_src\mid\SH1107\SH1107_ctrl.c::SH1107_display_bitmap_all_data(bitmap_128_t bitmap)::108:0" data-file-path="c:\dev\tetris_src\mid\SH1107\SH1107_ctrl.c">
+<rect x="1281.25" y="552" width="254" height="28">
+</rect>
+<text x="1418.25" y="570" text-anchor="middle">SH1107_display_bitmap_all_data</text>
+<g class="node-remove-button" data-node-id="c:\dev\tetris_src\mid\SH1107\SH1107_ctrl.c::SH1107_display_bitmap_all_data(bitmap_128_t bitmap)::108:0">
+<rect x="1289.25" y="560" width="12" height="12">
+</rect>
+<text x="1295.25" y="566" text-anchor="middle" dominant-baseline="middle">×</text>
+</g>
+</g>
+<g class="func-node" data-node-id="c:\dev\tetris_src\mid\SH1107\SH1107_ctrl.c::initialize_entire_display()::256:0" data-file-path="c:\dev\tetris_src\mid\SH1107\SH1107_ctrl.c">
+<rect x="1524.25" y="464" width="219" height="28">
+</rect>
+<text x="1643.75" y="482" text-anchor="middle">initialize_entire_display</text>
+<g class="node-remove-button" data-node-id="c:\dev\tetris_src\mid\SH1107\SH1107_ctrl.c::initialize_entire_display()::256:0">
+<rect x="1532.25" y="472" width="12" height="12">
+</rect>
+<text x="1538.25" y="478" text-anchor="middle" dominant-baseline="middle">×</text>
+</g>
+</g>
+<g class="func-node" data-node-id="c:\dev\tetris_src\mid\SH1107\SH1107_ctrl.c::sh1107_execute_startup_sequence()::44:0" data-file-path="c:\dev\tetris_src\mid\SH1107\SH1107_ctrl.c">
+<rect x="1503.25" y="346" width="261" height="28">
+</rect>
+<text x="1643.75" y="364" text-anchor="middle">sh1107_execute_startup_sequence</text>
+<g class="node-remove-button" data-node-id="c:\dev\tetris_src\mid\SH1107\SH1107_ctrl.c::sh1107_execute_startup_sequence()::44:0">
+<rect x="1511.25" y="354" width="12" height="12">
+</rect>
+<text x="1517.25" y="360" text-anchor="middle" dominant-baseline="middle">×</text>
+</g>
+</g>
+<g class="func-node" data-node-id="c:\dev\tetris_src\mid\SH1107\SH1107_init.c::SH1107_initialize(const SH1107_config_t config)::36:0" data-file-path="c:\dev\tetris_src\mid\SH1107\SH1107_init.c">
+<rect x="1552.25" y="198" width="163" height="28">
+</rect>
+<text x="1643.75" y="216" text-anchor="middle">SH1107_initialize</text>
+<g class="node-remove-button" data-node-id="c:\dev\tetris_src\mid\SH1107\SH1107_init.c::SH1107_initialize(const SH1107_config_t config)::36:0">
+<rect x="1560.25" y="206" width="12" height="12">
+</rect>
+<text x="1566.25" y="212" text-anchor="middle" dominant-baseline="middle">×</text>
+</g>
+</g>
+<g class="func-node" data-node-id="c:\dev\tetris_src\mid\SH1107\SH1107_ctrl.c::SH1107_display_bitmap_updated_data(bitmap_128_t current_bitmap, bitmap_128_t previous_bitmap)::172:0" data-file-path="c:\dev\tetris_src\mid\SH1107\SH1107_ctrl.c">
+<rect x="1565.25" y="552" width="282" height="28">
+</rect>
+<text x="1716.25" y="570" text-anchor="middle">SH1107_display_bitmap_updated_data</text>
+<g class="node-remove-button" data-node-id="c:\dev\tetris_src\mid\SH1107\SH1107_ctrl.c::SH1107_display_bitmap_updated_data(bitmap_128_t current_bitmap, bitmap_128_t previous_bitmap)::172:0">
+<rect x="1573.25" y="560" width="12" height="12">
+</rect>
+<text x="1579.25" y="566" text-anchor="middle" dominant-baseline="middle">×</text>
+</g>
+</g>
+<g class="edge" data-edge-id="c:\dev\tetris_src\mid\SH1107\SH1107_ctrl.c::SH1107_display_bitmap_data(bitmap_128_t bitmap)::79:0->c:\dev\tetris_src\drv\I2C\I2C_ops.c::I2C_read_TX_abrt(I2C_ch_t ch)::149:0" data-from="c:\dev\tetris_src\mid\SH1107\SH1107_ctrl.c::SH1107_display_bitmap_data(bitmap_128_t bitmap)::79:0" data-to="c:\dev\tetris_src\drv\I2C\I2C_ops.c::I2C_read_TX_abrt(I2C_ch_t ch)::149:0">
+<path d="M1322.3068181818182,492 L1200.8646643037864,520.8445601653625 Q1196,522 1196,527 L1196,561 Q1196,566 1196,571 L1196,605 Q1196,610 1196,615 L1196,635 Q1196,640 1196,645 L1196,665 Q1196,670 1200.8646643037864,671.1554398346375 L1322.3068181818182,700" marker-end="url(#arrow)">
+</path>
+</g>
+<g class="edge" data-edge-id="c:\dev\tetris_src\app\display_stick\display_stick.c::DISPLAY_STICK_main()::29:0->c:\dev\tetris_src\mid\SH1107\SH1107_ctrl.c::SH1107_display_bitmap_data(bitmap_128_t bitmap)::79:0" data-from="c:\dev\tetris_src\app\display_stick\display_stick.c::DISPLAY_STICK_main()::29:0" data-to="c:\dev\tetris_src\mid\SH1107\SH1107_ctrl.c::SH1107_display_bitmap_data(bitmap_128_t bitmap)::79:0">
+<path d="M130,374 L130,399 Q130,404 134.9979835293867,404.1419881684485 L1181.0020164706134,433.8580118315515 Q1186,434 1190.8776806912515,435.0991956487327 L1319.125,464" marker-end="url(#arrow)">
+</path>
+</g>
+<g class="edge" data-edge-id="c:\dev\tetris_src\app\tetris\tetris_display_ctrl.c::tetris_display_waiting_start()::50:0->c:\dev\tetris_src\mid\SH1107\SH1107_ctrl.c::SH1107_display_bitmap_data(bitmap_128_t bitmap)::79:0" data-from="c:\dev\tetris_src\app\tetris\tetris_display_ctrl.c::tetris_display_waiting_start()::50:0" data-to="c:\dev\tetris_src\mid\SH1107\SH1107_ctrl.c::SH1107_display_bitmap_data(bitmap_128_t bitmap)::79:0">
+<path d="M405,374 L405,399 Q405,404 409.99649683270707,404.1871347128355 L1201.0035031672928,433.8128652871645 Q1206,434 1210.849489226422,435.21756077582063 L1325.4886363636363,464" marker-end="url(#arrow)">
+</path>
+</g>
+<g class="edge" data-edge-id="c:\dev\tetris_src\app\tetris\tetris_main.c::TETRIS_main(TETRIS_input_parameter_t * input_handler)::60:0->c:\dev\tetris_src\app\tetris\tetris_display_ctrl.c::tetris_display_waiting_start()::50:0" data-from="c:\dev\tetris_src\app\tetris\tetris_main.c::TETRIS_main(TETRIS_input_parameter_t * input_handler)::60:0" data-to="c:\dev\tetris_src\app\tetris\tetris_display_ctrl.c::tetris_display_waiting_start()::50:0">
+<path d="M611,221.98874296435272 L409.9332146613582,255.185510524954 Q405,256 405,261 L405,281 Q405,286 405,291 L405,311 Q405,316 405,321 L405,346" marker-end="url(#arrow)">
+</path>
+</g>
+<g class="edge" data-edge-id="c:\dev\tetris_src\main.c::main(void)::42:0->c:\dev\tetris_src\app\tetris\tetris_main.c::TETRIS_main(TETRIS_input_parameter_t * input_handler)::60:0" data-from="c:\dev\tetris_src\main.c::main(void)::42:0" data-to="c:\dev\tetris_src\app\tetris\tetris_main.c::TETRIS_main(TETRIS_input_parameter_t * input_handler)::60:0">
+<path d="M1039.5,69.26315789473685 L676.472527264607,107.47657607740979 Q671.5,108 671.5,113 L671.5,133 Q671.5,138 671.5,143 L671.5,163 Q671.5,168 671.5,173 L671.5,198" marker-end="url(#arrow)">
+</path>
+</g>
+<g class="edge" data-edge-id="c:\dev\tetris_src\app\tetris\tetris_display_ctrl.c::tetris_display_ctrl_in_game(tetris_compute_state_t * compute_state_ptr)::83:0->c:\dev\tetris_src\mid\SH1107\SH1107_ctrl.c::SH1107_display_bitmap_data(bitmap_128_t bitmap)::79:0" data-from="c:\dev\tetris_src\app\tetris\tetris_display_ctrl.c::tetris_display_ctrl_in_game(tetris_compute_state_t * compute_state_ptr)::83:0" data-to="c:\dev\tetris_src\mid\SH1107\SH1107_ctrl.c::SH1107_display_bitmap_data(bitmap_128_t bitmap)::79:0">
+<path d="M671.5,374 L671.5,399 Q671.5,404 676.4968443681456,404.1776129514744 L1510.5031556318545,433.8223870485256 Q1515.5,434 1510.7486805619242,435.55722946201365 L1423.965909090909,464" marker-end="url(#arrow)">
+</path>
+</g>
+<g class="edge" data-edge-id="c:\dev\tetris_src\app\tetris\tetris_main.c::TETRIS_main(TETRIS_input_parameter_t * input_handler)::60:0->c:\dev\tetris_src\app\tetris\tetris_display_ctrl.c::tetris_display_ctrl_in_game(tetris_compute_state_t * compute_state_ptr)::83:0" data-from="c:\dev\tetris_src\app\tetris\tetris_main.c::TETRIS_main(TETRIS_input_parameter_t * input_handler)::60:0" data-to="c:\dev\tetris_src\app\tetris\tetris_display_ctrl.c::tetris_display_ctrl_in_game(tetris_compute_state_t * compute_state_ptr)::83:0">
+<path d="M671.5,226 L671.5,251 Q671.5,256 671.5,261 L671.5,281 Q671.5,286 671.5,291 L671.5,311 Q671.5,316 671.5,321 L671.5,346" marker-end="url(#arrow)">
+</path>
+</g>
+<g class="edge" data-edge-id="c:\dev\tetris_src\app\tetris\tetris_display_ctrl.c::tetris_display_waiting_restart()::107:0->c:\dev\tetris_src\mid\SH1107\SH1107_ctrl.c::SH1107_display_bitmap_data(bitmap_128_t bitmap)::79:0" data-from="c:\dev\tetris_src\app\tetris\tetris_display_ctrl.c::tetris_display_waiting_restart()::107:0" data-to="c:\dev\tetris_src\mid\SH1107\SH1107_ctrl.c::SH1107_display_bitmap_data(bitmap_128_t bitmap)::79:0">
+<path d="M945,374 L945,399 Q945,404 949.9935597460428,404.2536948219836 L1530.5064402539572,433.7463051780164 Q1535.5,434 1530.6917925605476,435.37154701676434 L1430.3295454545455,464" marker-end="url(#arrow)">
+</path>
+</g>
+<g class="edge" data-edge-id="c:\dev\tetris_src\app\tetris\tetris_main.c::TETRIS_main(TETRIS_input_parameter_t * input_handler)::60:0->c:\dev\tetris_src\app\tetris\tetris_display_ctrl.c::tetris_display_waiting_restart()::107:0" data-from="c:\dev\tetris_src\app\tetris\tetris_main.c::TETRIS_main(TETRIS_input_parameter_t * input_handler)::60:0" data-to="c:\dev\tetris_src\app\tetris\tetris_display_ctrl.c::tetris_display_waiting_restart()::107:0">
+<path d="M732,221.7330895795247 L940.0634744456805,255.20582404244954 Q945,256 945,261 L945,281 Q945,286 945,291 L945,311 Q945,316 945,321 L945,346" marker-end="url(#arrow)">
+</path>
+</g>
+<g class="edge" data-edge-id="c:\dev\tetris_src\mid\SH1107\SH1107_ctrl.c::SH1107_display_bitmap_all_data(bitmap_128_t bitmap)::108:0->c:\dev\tetris_src\drv\I2C\I2C_ops.c::I2C_read_TX_abrt(I2C_ch_t ch)::149:0" data-from="c:\dev\tetris_src\mid\SH1107\SH1107_ctrl.c::SH1107_display_bitmap_all_data(bitmap_128_t bitmap)::108:0" data-to="c:\dev\tetris_src\drv\I2C\I2C_ops.c::I2C_read_TX_abrt(I2C_ch_t ch)::149:0">
+<path d="M1408.25,580 L1408.25,605 Q1408.25,610 1408.25,615 L1408.25,635 Q1408.25,640 1408.25,645 L1408.25,665 Q1408.25,670 1405.6349189007371,674.2616136432433 L1389.840909090909,700" marker-end="url(#arrow)">
+</path>
+</g>
+<g class="edge" data-edge-id="c:\dev\tetris_src\mid\SH1107\SH1107_ctrl.c::SH1107_display_bitmap_data(bitmap_128_t bitmap)::79:0->c:\dev\tetris_src\mid\SH1107\SH1107_ctrl.c::SH1107_display_bitmap_all_data(bitmap_128_t bitmap)::108:0" data-from="c:\dev\tetris_src\mid\SH1107\SH1107_ctrl.c::SH1107_display_bitmap_data(bitmap_128_t bitmap)::79:0" data-to="c:\dev\tetris_src\mid\SH1107\SH1107_ctrl.c::SH1107_display_bitmap_all_data(bitmap_128_t bitmap)::108:0">
+<path d="M1349.6704545454545,492 L1286.5709549185722,519.9735816985675 Q1282,522 1286.7214740452246,523.6455038256624 L1368.0795454545455,552" marker-end="url(#arrow)">
+</path>
+</g>
+<g class="edge" data-edge-id="c:\dev\tetris_src\mid\SH1107\SH1107_ctrl.c::initialize_entire_display()::256:0->c:\dev\tetris_src\mid\SH1107\SH1107_ctrl.c::SH1107_display_bitmap_all_data(bitmap_128_t bitmap)::108:0" data-from="c:\dev\tetris_src\mid\SH1107\SH1107_ctrl.c::initialize_entire_display()::256:0" data-to="c:\dev\tetris_src\mid\SH1107\SH1107_ctrl.c::SH1107_display_bitmap_all_data(bitmap_128_t bitmap)::108:0">
+<path d="M1593.5795454545455,492 L1512.2214740452246,520.3544961743376 Q1507.5,522 1502.9290450814278,524.0264183014325 L1439.8295454545455,552" marker-end="url(#arrow)">
+</path>
+</g>
+<g class="edge" data-edge-id="c:\dev\tetris_src\mid\SH1107\SH1107_ctrl.c::sh1107_execute_startup_sequence()::44:0->c:\dev\tetris_src\mid\SH1107\SH1107_ctrl.c::initialize_entire_display()::256:0" data-from="c:\dev\tetris_src\mid\SH1107\SH1107_ctrl.c::sh1107_execute_startup_sequence()::44:0" data-to="c:\dev\tetris_src\mid\SH1107\SH1107_ctrl.c::initialize_entire_display()::256:0">
+<path d="M1633.75,374 L1633.75,399 Q1633.75,404 1633.75,409 L1633.75,429 Q1633.75,434 1633.75,439 L1633.75,464" marker-end="url(#arrow)">
+</path>
+</g>
+<g class="edge" data-edge-id="c:\dev\tetris_src\mid\SH1107\SH1107_init.c::SH1107_initialize(const SH1107_config_t config)::36:0->c:\dev\tetris_src\mid\SH1107\SH1107_ctrl.c::sh1107_execute_startup_sequence()::44:0" data-from="c:\dev\tetris_src\mid\SH1107\SH1107_init.c::SH1107_initialize(const SH1107_config_t config)::36:0" data-to="c:\dev\tetris_src\mid\SH1107\SH1107_ctrl.c::sh1107_execute_startup_sequence()::44:0">
+<path d="M1633.75,226 L1633.75,251 Q1633.75,256 1633.75,261 L1633.75,281 Q1633.75,286 1633.75,291 L1633.75,311 Q1633.75,316 1633.75,321 L1633.75,346" marker-end="url(#arrow)">
+</path>
+</g>
+<g class="edge" data-edge-id="c:\dev\tetris_src\main.c::main(void)::42:0->c:\dev\tetris_src\mid\SH1107\SH1107_init.c::SH1107_initialize(const SH1107_config_t config)::36:0" data-from="c:\dev\tetris_src\main.c::main(void)::42:0" data-to="c:\dev\tetris_src\mid\SH1107\SH1107_init.c::SH1107_initialize(const SH1107_config_t config)::36:0">
+<path d="M1139.5,68.04225999081305 L1628.7662602022483,107.59708856021852 Q1633.75,108 1633.75,113 L1633.75,133 Q1633.75,138 1633.75,143 L1633.75,163 Q1633.75,168 1633.75,173 L1633.75,198" marker-end="url(#arrow)">
+</path>
+</g>
+<g class="edge" data-edge-id="c:\dev\tetris_src\mid\SH1107\SH1107_ctrl.c::SH1107_display_bitmap_updated_data(bitmap_128_t current_bitmap, bitmap_128_t previous_bitmap)::172:0->c:\dev\tetris_src\drv\I2C\I2C_ops.c::I2C_read_TX_abrt(I2C_ch_t ch)::149:0" data-from="c:\dev\tetris_src\mid\SH1107\SH1107_ctrl.c::SH1107_display_bitmap_updated_data(bitmap_128_t current_bitmap, bitmap_128_t previous_bitmap)::172:0" data-to="c:\dev\tetris_src\drv\I2C\I2C_ops.c::I2C_read_TX_abrt(I2C_ch_t ch)::149:0">
+<path d="M1706.25,580 L1706.25,605 Q1706.25,610 1706.25,615 L1706.25,635 Q1706.25,640 1706.25,645 L1706.25,665 Q1706.25,670 1701.2952020447074,670.6708034154858 L1449.25,704.7938461538462" marker-end="url(#arrow)">
+</path>
+</g>
+<g class="edge" data-edge-id="c:\dev\tetris_src\mid\SH1107\SH1107_ctrl.c::SH1107_display_bitmap_data(bitmap_128_t bitmap)::79:0->c:\dev\tetris_src\mid\SH1107\SH1107_ctrl.c::SH1107_display_bitmap_updated_data(bitmap_128_t current_bitmap, bitmap_128_t previous_bitmap)::172:0" data-from="c:\dev\tetris_src\mid\SH1107\SH1107_ctrl.c::SH1107_display_bitmap_data(bitmap_128_t bitmap)::79:0" data-to="c:\dev\tetris_src\mid\SH1107\SH1107_ctrl.c::SH1107_display_bitmap_updated_data(bitmap_128_t current_bitmap, bitmap_128_t previous_bitmap)::172:0">
+<path d="M1484.659090909091,492 L1701.2952020447074,521.3291965845142 Q1706.25,522 1706.25,527 L1706.25,552" marker-end="url(#arrow)">
+</path>
+</g>
+</g>

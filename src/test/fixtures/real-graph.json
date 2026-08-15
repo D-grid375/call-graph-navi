@@ -1,0 +1,383 @@
+{
+  "rootNodeId": "c:\\dev\\tetris_src\\drv\\I2C\\I2C_ops.c::I2C_read_TX_abrt(I2C_ch_t ch)::149:0",
+  "direction": "incoming",
+  "files": [
+    {
+      "filePath": "c:\\dev\\tetris_src\\drv\\I2C\\I2C_ops.c",
+      "displayName": "I2C_ops.c",
+      "nodeIds": [
+        "c:\\dev\\tetris_src\\drv\\I2C\\I2C_ops.c::I2C_read_TX_abrt(I2C_ch_t ch)::149:0"
+      ]
+    },
+    {
+      "filePath": "c:\\dev\\tetris_src\\mid\\SH1107\\SH1107_ctrl.c",
+      "displayName": "SH1107_ctrl.c",
+      "nodeIds": [
+        "c:\\dev\\tetris_src\\mid\\SH1107\\SH1107_ctrl.c::SH1107_display_bitmap_data(bitmap_128_t bitmap)::79:0",
+        "c:\\dev\\tetris_src\\mid\\SH1107\\SH1107_ctrl.c::SH1107_display_bitmap_all_data(bitmap_128_t bitmap)::108:0",
+        "c:\\dev\\tetris_src\\mid\\SH1107\\SH1107_ctrl.c::initialize_entire_display()::256:0",
+        "c:\\dev\\tetris_src\\mid\\SH1107\\SH1107_ctrl.c::sh1107_execute_startup_sequence()::44:0",
+        "c:\\dev\\tetris_src\\mid\\SH1107\\SH1107_ctrl.c::SH1107_display_bitmap_updated_data(bitmap_128_t current_bitmap, bitmap_128_t previous_bitmap)::172:0"
+      ]
+    },
+    {
+      "filePath": "c:\\dev\\tetris_src\\app\\display_stick\\display_stick.c",
+      "displayName": "display_stick.c",
+      "nodeIds": [
+        "c:\\dev\\tetris_src\\app\\display_stick\\display_stick.c::DISPLAY_STICK_main()::29:0"
+      ]
+    },
+    {
+      "filePath": "c:\\dev\\tetris_src\\app\\tetris\\tetris_display_ctrl.c",
+      "displayName": "tetris_display_ctrl.c",
+      "nodeIds": [
+        "c:\\dev\\tetris_src\\app\\tetris\\tetris_display_ctrl.c::tetris_display_waiting_start()::50:0",
+        "c:\\dev\\tetris_src\\app\\tetris\\tetris_display_ctrl.c::tetris_display_ctrl_in_game(tetris_compute_state_t * compute_state_ptr)::83:0",
+        "c:\\dev\\tetris_src\\app\\tetris\\tetris_display_ctrl.c::tetris_display_waiting_restart()::107:0"
+      ]
+    },
+    {
+      "filePath": "c:\\dev\\tetris_src\\app\\tetris\\tetris_main.c",
+      "displayName": "tetris_main.c",
+      "nodeIds": [
+        "c:\\dev\\tetris_src\\app\\tetris\\tetris_main.c::TETRIS_main(TETRIS_input_parameter_t * input_handler)::60:0"
+      ]
+    },
+    {
+      "filePath": "c:\\dev\\tetris_src\\main.c",
+      "displayName": "main.c",
+      "nodeIds": [
+        "c:\\dev\\tetris_src\\main.c::main(void)::42:0"
+      ]
+    },
+    {
+      "filePath": "c:\\dev\\tetris_src\\mid\\SH1107\\SH1107_init.c",
+      "displayName": "SH1107_init.c",
+      "nodeIds": [
+        "c:\\dev\\tetris_src\\mid\\SH1107\\SH1107_init.c::SH1107_initialize(const SH1107_config_t config)::36:0"
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "id": "c:\\dev\\tetris_src\\drv\\I2C\\I2C_ops.c::I2C_read_TX_abrt(I2C_ch_t ch)::149:0",
+      "name": "I2C_read_TX_abrt",
+      "filePath": "c:\\dev\\tetris_src\\drv\\I2C\\I2C_ops.c",
+      "line": 149,
+      "character": 5,
+      "kind": "Function",
+      "isRoot": true,
+      "view": {
+        "visibility": "visible",
+        "searchSelect": false,
+        "searchHit": false
+      }
+    },
+    {
+      "id": "c:\\dev\\tetris_src\\mid\\SH1107\\SH1107_ctrl.c::SH1107_display_bitmap_data(bitmap_128_t bitmap)::79:0",
+      "name": "SH1107_display_bitmap_data",
+      "filePath": "c:\\dev\\tetris_src\\mid\\SH1107\\SH1107_ctrl.c",
+      "line": 79,
+      "character": 5,
+      "kind": "Function",
+      "isRoot": false,
+      "view": {
+        "visibility": "visible",
+        "searchSelect": false,
+        "searchHit": false
+      }
+    },
+    {
+      "id": "c:\\dev\\tetris_src\\app\\display_stick\\display_stick.c::DISPLAY_STICK_main()::29:0",
+      "name": "DISPLAY_STICK_main",
+      "filePath": "c:\\dev\\tetris_src\\app\\display_stick\\display_stick.c",
+      "line": 29,
+      "character": 5,
+      "kind": "Function",
+      "isRoot": false,
+      "view": {
+        "visibility": "visible",
+        "searchSelect": false,
+        "searchHit": false
+      }
+    },
+    {
+      "id": "c:\\dev\\tetris_src\\app\\tetris\\tetris_display_ctrl.c::tetris_display_waiting_start()::50:0",
+      "name": "tetris_display_waiting_start",
+      "filePath": "c:\\dev\\tetris_src\\app\\tetris\\tetris_display_ctrl.c",
+      "line": 50,
+      "character": 5,
+      "kind": "Function",
+      "isRoot": false,
+      "view": {
+        "visibility": "visible",
+        "searchSelect": false,
+        "searchHit": false
+      }
+    },
+    {
+      "id": "c:\\dev\\tetris_src\\app\\tetris\\tetris_main.c::TETRIS_main(TETRIS_input_parameter_t * input_handler)::60:0",
+      "name": "TETRIS_main",
+      "filePath": "c:\\dev\\tetris_src\\app\\tetris\\tetris_main.c",
+      "line": 60,
+      "character": 5,
+      "kind": "Function",
+      "isRoot": false,
+      "view": {
+        "visibility": "visible",
+        "searchSelect": false,
+        "searchHit": false
+      }
+    },
+    {
+      "id": "c:\\dev\\tetris_src\\main.c::main(void)::42:0",
+      "name": "main",
+      "filePath": "c:\\dev\\tetris_src\\main.c",
+      "line": 42,
+      "character": 5,
+      "kind": "Function",
+      "isRoot": false,
+      "view": {
+        "visibility": "visible",
+        "searchSelect": false,
+        "searchHit": false
+      }
+    },
+    {
+      "id": "c:\\dev\\tetris_src\\app\\tetris\\tetris_display_ctrl.c::tetris_display_ctrl_in_game(tetris_compute_state_t * compute_state_ptr)::83:0",
+      "name": "tetris_display_ctrl_in_game",
+      "filePath": "c:\\dev\\tetris_src\\app\\tetris\\tetris_display_ctrl.c",
+      "line": 83,
+      "character": 5,
+      "kind": "Function",
+      "isRoot": false,
+      "view": {
+        "visibility": "visible",
+        "searchSelect": false,
+        "searchHit": false
+      }
+    },
+    {
+      "id": "c:\\dev\\tetris_src\\app\\tetris\\tetris_display_ctrl.c::tetris_display_waiting_restart()::107:0",
+      "name": "tetris_display_waiting_restart",
+      "filePath": "c:\\dev\\tetris_src\\app\\tetris\\tetris_display_ctrl.c",
+      "line": 107,
+      "character": 5,
+      "kind": "Function",
+      "isRoot": false,
+      "view": {
+        "visibility": "visible",
+        "searchSelect": false,
+        "searchHit": false
+      }
+    },
+    {
+      "id": "c:\\dev\\tetris_src\\mid\\SH1107\\SH1107_ctrl.c::SH1107_display_bitmap_all_data(bitmap_128_t bitmap)::108:0",
+      "name": "SH1107_display_bitmap_all_data",
+      "filePath": "c:\\dev\\tetris_src\\mid\\SH1107\\SH1107_ctrl.c",
+      "line": 108,
+      "character": 5,
+      "kind": "Function",
+      "isRoot": false,
+      "view": {
+        "visibility": "visible",
+        "searchSelect": false,
+        "searchHit": false
+      }
+    },
+    {
+      "id": "c:\\dev\\tetris_src\\mid\\SH1107\\SH1107_ctrl.c::initialize_entire_display()::256:0",
+      "name": "initialize_entire_display",
+      "filePath": "c:\\dev\\tetris_src\\mid\\SH1107\\SH1107_ctrl.c",
+      "line": 256,
+      "character": 12,
+      "kind": "Function",
+      "isRoot": false,
+      "view": {
+        "visibility": "visible",
+        "searchSelect": false,
+        "searchHit": false
+      }
+    },
+    {
+      "id": "c:\\dev\\tetris_src\\mid\\SH1107\\SH1107_ctrl.c::sh1107_execute_startup_sequence()::44:0",
+      "name": "sh1107_execute_startup_sequence",
+      "filePath": "c:\\dev\\tetris_src\\mid\\SH1107\\SH1107_ctrl.c",
+      "line": 44,
+      "character": 5,
+      "kind": "Function",
+      "isRoot": false,
+      "view": {
+        "visibility": "visible",
+        "searchSelect": false,
+        "searchHit": false
+      }
+    },
+    {
+      "id": "c:\\dev\\tetris_src\\mid\\SH1107\\SH1107_init.c::SH1107_initialize(const SH1107_config_t config)::36:0",
+      "name": "SH1107_initialize",
+      "filePath": "c:\\dev\\tetris_src\\mid\\SH1107\\SH1107_init.c",
+      "line": 36,
+      "character": 5,
+      "kind": "Function",
+      "isRoot": false,
+      "view": {
+        "visibility": "visible",
+        "searchSelect": false,
+        "searchHit": false
+      }
+    },
+    {
+      "id": "c:\\dev\\tetris_src\\mid\\SH1107\\SH1107_ctrl.c::SH1107_display_bitmap_updated_data(bitmap_128_t current_bitmap, bitmap_128_t previous_bitmap)::172:0",
+      "name": "SH1107_display_bitmap_updated_data",
+      "filePath": "c:\\dev\\tetris_src\\mid\\SH1107\\SH1107_ctrl.c",
+      "line": 172,
+      "character": 5,
+      "kind": "Function",
+      "isRoot": false,
+      "view": {
+        "visibility": "visible",
+        "searchSelect": false,
+        "searchHit": false
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "c:\\dev\\tetris_src\\mid\\SH1107\\SH1107_ctrl.c::SH1107_display_bitmap_data(bitmap_128_t bitmap)::79:0->c:\\dev\\tetris_src\\drv\\I2C\\I2C_ops.c::I2C_read_TX_abrt(I2C_ch_t ch)::149:0",
+      "from": "c:\\dev\\tetris_src\\mid\\SH1107\\SH1107_ctrl.c::SH1107_display_bitmap_data(bitmap_128_t bitmap)::79:0",
+      "to": "c:\\dev\\tetris_src\\drv\\I2C\\I2C_ops.c::I2C_read_TX_abrt(I2C_ch_t ch)::149:0",
+      "view": {
+        "visibility": "visible"
+      }
+    },
+    {
+      "id": "c:\\dev\\tetris_src\\app\\display_stick\\display_stick.c::DISPLAY_STICK_main()::29:0->c:\\dev\\tetris_src\\mid\\SH1107\\SH1107_ctrl.c::SH1107_display_bitmap_data(bitmap_128_t bitmap)::79:0",
+      "from": "c:\\dev\\tetris_src\\app\\display_stick\\display_stick.c::DISPLAY_STICK_main()::29:0",
+      "to": "c:\\dev\\tetris_src\\mid\\SH1107\\SH1107_ctrl.c::SH1107_display_bitmap_data(bitmap_128_t bitmap)::79:0",
+      "view": {
+        "visibility": "visible"
+      }
+    },
+    {
+      "id": "c:\\dev\\tetris_src\\app\\tetris\\tetris_display_ctrl.c::tetris_display_waiting_start()::50:0->c:\\dev\\tetris_src\\mid\\SH1107\\SH1107_ctrl.c::SH1107_display_bitmap_data(bitmap_128_t bitmap)::79:0",
+      "from": "c:\\dev\\tetris_src\\app\\tetris\\tetris_display_ctrl.c::tetris_display_waiting_start()::50:0",
+      "to": "c:\\dev\\tetris_src\\mid\\SH1107\\SH1107_ctrl.c::SH1107_display_bitmap_data(bitmap_128_t bitmap)::79:0",
+      "view": {
+        "visibility": "visible"
+      }
+    },
+    {
+      "id": "c:\\dev\\tetris_src\\app\\tetris\\tetris_main.c::TETRIS_main(TETRIS_input_parameter_t * input_handler)::60:0->c:\\dev\\tetris_src\\app\\tetris\\tetris_display_ctrl.c::tetris_display_waiting_start()::50:0",
+      "from": "c:\\dev\\tetris_src\\app\\tetris\\tetris_main.c::TETRIS_main(TETRIS_input_parameter_t * input_handler)::60:0",
+      "to": "c:\\dev\\tetris_src\\app\\tetris\\tetris_display_ctrl.c::tetris_display_waiting_start()::50:0",
+      "view": {
+        "visibility": "visible"
+      }
+    },
+    {
+      "id": "c:\\dev\\tetris_src\\main.c::main(void)::42:0->c:\\dev\\tetris_src\\app\\tetris\\tetris_main.c::TETRIS_main(TETRIS_input_parameter_t * input_handler)::60:0",
+      "from": "c:\\dev\\tetris_src\\main.c::main(void)::42:0",
+      "to": "c:\\dev\\tetris_src\\app\\tetris\\tetris_main.c::TETRIS_main(TETRIS_input_parameter_t * input_handler)::60:0",
+      "view": {
+        "visibility": "visible"
+      }
+    },
+    {
+      "id": "c:\\dev\\tetris_src\\app\\tetris\\tetris_display_ctrl.c::tetris_display_ctrl_in_game(tetris_compute_state_t * compute_state_ptr)::83:0->c:\\dev\\tetris_src\\mid\\SH1107\\SH1107_ctrl.c::SH1107_display_bitmap_data(bitmap_128_t bitmap)::79:0",
+      "from": "c:\\dev\\tetris_src\\app\\tetris\\tetris_display_ctrl.c::tetris_display_ctrl_in_game(tetris_compute_state_t * compute_state_ptr)::83:0",
+      "to": "c:\\dev\\tetris_src\\mid\\SH1107\\SH1107_ctrl.c::SH1107_display_bitmap_data(bitmap_128_t bitmap)::79:0",
+      "view": {
+        "visibility": "visible"
+      }
+    },
+    {
+      "id": "c:\\dev\\tetris_src\\app\\tetris\\tetris_main.c::TETRIS_main(TETRIS_input_parameter_t * input_handler)::60:0->c:\\dev\\tetris_src\\app\\tetris\\tetris_display_ctrl.c::tetris_display_ctrl_in_game(tetris_compute_state_t * compute_state_ptr)::83:0",
+      "from": "c:\\dev\\tetris_src\\app\\tetris\\tetris_main.c::TETRIS_main(TETRIS_input_parameter_t * input_handler)::60:0",
+      "to": "c:\\dev\\tetris_src\\app\\tetris\\tetris_display_ctrl.c::tetris_display_ctrl_in_game(tetris_compute_state_t * compute_state_ptr)::83:0",
+      "view": {
+        "visibility": "visible"
+      }
+    },
+    {
+      "id": "c:\\dev\\tetris_src\\app\\tetris\\tetris_display_ctrl.c::tetris_display_waiting_restart()::107:0->c:\\dev\\tetris_src\\mid\\SH1107\\SH1107_ctrl.c::SH1107_display_bitmap_data(bitmap_128_t bitmap)::79:0",
+      "from": "c:\\dev\\tetris_src\\app\\tetris\\tetris_display_ctrl.c::tetris_display_waiting_restart()::107:0",
+      "to": "c:\\dev\\tetris_src\\mid\\SH1107\\SH1107_ctrl.c::SH1107_display_bitmap_data(bitmap_128_t bitmap)::79:0",
+      "view": {
+        "visibility": "visible"
+      }
+    },
+    {
+      "id": "c:\\dev\\tetris_src\\app\\tetris\\tetris_main.c::TETRIS_main(TETRIS_input_parameter_t * input_handler)::60:0->c:\\dev\\tetris_src\\app\\tetris\\tetris_display_ctrl.c::tetris_display_waiting_restart()::107:0",
+      "from": "c:\\dev\\tetris_src\\app\\tetris\\tetris_main.c::TETRIS_main(TETRIS_input_parameter_t * input_handler)::60:0",
+      "to": "c:\\dev\\tetris_src\\app\\tetris\\tetris_display_ctrl.c::tetris_display_waiting_restart()::107:0",
+      "view": {
+        "visibility": "visible"
+      }
+    },
+    {
+      "id": "c:\\dev\\tetris_src\\mid\\SH1107\\SH1107_ctrl.c::SH1107_display_bitmap_all_data(bitmap_128_t bitmap)::108:0->c:\\dev\\tetris_src\\drv\\I2C\\I2C_ops.c::I2C_read_TX_abrt(I2C_ch_t ch)::149:0",
+      "from": "c:\\dev\\tetris_src\\mid\\SH1107\\SH1107_ctrl.c::SH1107_display_bitmap_all_data(bitmap_128_t bitmap)::108:0",
+      "to": "c:\\dev\\tetris_src\\drv\\I2C\\I2C_ops.c::I2C_read_TX_abrt(I2C_ch_t ch)::149:0",
+      "view": {
+        "visibility": "visible"
+      }
+    },
+    {
+      "id": "c:\\dev\\tetris_src\\mid\\SH1107\\SH1107_ctrl.c::SH1107_display_bitmap_data(bitmap_128_t bitmap)::79:0->c:\\dev\\tetris_src\\mid\\SH1107\\SH1107_ctrl.c::SH1107_display_bitmap_all_data(bitmap_128_t bitmap)::108:0",
+      "from": "c:\\dev\\tetris_src\\mid\\SH1107\\SH1107_ctrl.c::SH1107_display_bitmap_data(bitmap_128_t bitmap)::79:0",
+      "to": "c:\\dev\\tetris_src\\mid\\SH1107\\SH1107_ctrl.c::SH1107_display_bitmap_all_data(bitmap_128_t bitmap)::108:0",
+      "view": {
+        "visibility": "visible"
+      }
+    },
+    {
+      "id": "c:\\dev\\tetris_src\\mid\\SH1107\\SH1107_ctrl.c::initialize_entire_display()::256:0->c:\\dev\\tetris_src\\mid\\SH1107\\SH1107_ctrl.c::SH1107_display_bitmap_all_data(bitmap_128_t bitmap)::108:0",
+      "from": "c:\\dev\\tetris_src\\mid\\SH1107\\SH1107_ctrl.c::initialize_entire_display()::256:0",
+      "to": "c:\\dev\\tetris_src\\mid\\SH1107\\SH1107_ctrl.c::SH1107_display_bitmap_all_data(bitmap_128_t bitmap)::108:0",
+      "view": {
+        "visibility": "visible"
+      }
+    },
+    {
+      "id": "c:\\dev\\tetris_src\\mid\\SH1107\\SH1107_ctrl.c::sh1107_execute_startup_sequence()::44:0->c:\\dev\\tetris_src\\mid\\SH1107\\SH1107_ctrl.c::initialize_entire_display()::256:0",
+      "from": "c:\\dev\\tetris_src\\mid\\SH1107\\SH1107_ctrl.c::sh1107_execute_startup_sequence()::44:0",
+      "to": "c:\\dev\\tetris_src\\mid\\SH1107\\SH1107_ctrl.c::initialize_entire_display()::256:0",
+      "view": {
+        "visibility": "visible"
+      }
+    },
+    {
+      "id": "c:\\dev\\tetris_src\\mid\\SH1107\\SH1107_init.c::SH1107_initialize(const SH1107_config_t config)::36:0->c:\\dev\\tetris_src\\mid\\SH1107\\SH1107_ctrl.c::sh1107_execute_startup_sequence()::44:0",
+      "from": "c:\\dev\\tetris_src\\mid\\SH1107\\SH1107_init.c::SH1107_initialize(const SH1107_config_t config)::36:0",
+      "to": "c:\\dev\\tetris_src\\mid\\SH1107\\SH1107_ctrl.c::sh1107_execute_startup_sequence()::44:0",
+      "view": {
+        "visibility": "visible"
+      }
+    },
+    {
+      "id": "c:\\dev\\tetris_src\\main.c::main(void)::42:0->c:\\dev\\tetris_src\\mid\\SH1107\\SH1107_init.c::SH1107_initialize(const SH1107_config_t config)::36:0",
+      "from": "c:\\dev\\tetris_src\\main.c::main(void)::42:0",
+      "to": "c:\\dev\\tetris_src\\mid\\SH1107\\SH1107_init.c::SH1107_initialize(const SH1107_config_t config)::36:0",
+      "view": {
+        "visibility": "visible"
+      }
+    },
+    {
+      "id": "c:\\dev\\tetris_src\\mid\\SH1107\\SH1107_ctrl.c::SH1107_display_bitmap_updated_data(bitmap_128_t current_bitmap, bitmap_128_t previous_bitmap)::172:0->c:\\dev\\tetris_src\\drv\\I2C\\I2C_ops.c::I2C_read_TX_abrt(I2C_ch_t ch)::149:0",
+      "from": "c:\\dev\\tetris_src\\mid\\SH1107\\SH1107_ctrl.c::SH1107_display_bitmap_updated_data(bitmap_128_t current_bitmap, bitmap_128_t previous_bitmap)::172:0",
+      "to": "c:\\dev\\tetris_src\\drv\\I2C\\I2C_ops.c::I2C_read_TX_abrt(I2C_ch_t ch)::149:0",
+      "view": {
+        "visibility": "visible"
+      }
+    },
+    {
+      "id": "c:\\dev\\tetris_src\\mid\\SH1107\\SH1107_ctrl.c::SH1107_display_bitmap_data(bitmap_128_t bitmap)::79:0->c:\\dev\\tetris_src\\mid\\SH1107\\SH1107_ctrl.c::SH1107_display_bitmap_updated_data(bitmap_128_t current_bitmap, bitmap_128_t previous_bitmap)::172:0",
+      "from": "c:\\dev\\tetris_src\\mid\\SH1107\\SH1107_ctrl.c::SH1107_display_bitmap_data(bitmap_128_t bitmap)::79:0",
+      "to": "c:\\dev\\tetris_src\\mid\\SH1107\\SH1107_ctrl.c::SH1107_display_bitmap_updated_data(bitmap_128_t current_bitmap, bitmap_128_t previous_bitmap)::172:0",
+      "view": {
+        "visibility": "visible"
+      }
+    }
+  ]
+}

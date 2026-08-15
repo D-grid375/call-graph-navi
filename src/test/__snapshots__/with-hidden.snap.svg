@@ -1,0 +1,12 @@
+<g id="viewport" transform="translate(12,52) scale(1)">
+<g class="file-group" data-file-path="/p/a.c">
+<rect x="20" y="16" width="130" height="92">
+</rect>
+<text x="30" y="32" dominant-baseline="middle">a.c</text>
+</g>
+<g class="func-node root" data-node-id="main" data-file-path="/p/a.c">
+<rect x="45" y="50" width="80" height="28">
+</rect>
+<text x="85" y="68" text-anchor="middle">main</text>
+</g>
+</g>

@@ -116,7 +116,11 @@
     "build": "npm run build:extension && npm run build:graph",
     "typecheck:extension": "tsc -p tsconfig.extension.json --noEmit",
     "typecheck:graph": "tsc -p tsconfig.graph.json --noEmit",
-    "typecheck": "npm run typecheck:extension && npm run typecheck:graph",
+    "typecheck:test": "tsc -p tsconfig.test.json --noEmit",
+    "typecheck": "npm run typecheck:extension && npm run typecheck:graph && npm run typecheck:test",
+    "pretest": "node -e \"require('fs').rmSync('out-test',{recursive:true,force:true})\" && tsc -p tsconfig.test.json",
+    "test": "node --test \"out-test/test/**/*.test.js\"",
+    "test:update": "npm run pretest && node -e \"process.env.UPDATE_SNAPSHOTS='1';require('child_process').execSync('node --test \\\"out-test/test/**/*.test.js\\\"',{stdio:'inherit',env:process.env})\"",
     "watch:extension": "esbuild ./src/extension.ts --bundle --outfile=out/extension.js --external:vscode --format=cjs --platform=node --watch",
     "watch:graph": "esbuild ./src/WebviewController/startup/startup.ts --bundle --outfile=media/graph.js --format=iife --platform=browser --target=es2020 --watch",
     "watch": "npm run watch:extension",
@@ -124,9 +128,11 @@
     "package": "npm run build && npm version patch --no-git-tag-version && npx @vscode/vsce package --no-dependencies"
   },
   "devDependencies": {
+    "@types/jsdom": "^30.0.0",
     "@types/vscode": "^1.80.0",
     "@types/node": "^18.0.0",
     "esbuild": "^0.20.0",
+    "jsdom": "^29.1.1",
     "typescript": "^5.3.0"
   },
   "dependencies": {

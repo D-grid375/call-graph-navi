@@ -1,0 +1,50 @@
+<g id="viewport" transform="translate(12,52) scale(1)">
+<g class="file-group" data-file-path="/p/a.c">
+<rect x="20" y="164" width="150" height="180">
+</rect>
+<text x="30" y="180" dominant-baseline="middle">a.c</text>
+</g>
+<g class="file-group" data-file-path="/p/b.c">
+<rect x="20" y="16" width="150" height="92">
+</rect>
+<g class="file-remove-button" data-file-path="/p/b.c">
+<rect x="28" y="24" width="16" height="16">
+</rect>
+<text x="36" y="32" text-anchor="middle" dominant-baseline="middle">×</text>
+</g>
+<text x="52" y="32" dominant-baseline="middle">b.c</text>
+</g>
+<g class="func-node root" data-node-id="main" data-file-path="/p/a.c">
+<rect x="55" y="286" width="80" height="28">
+</rect>
+<text x="95" y="304" text-anchor="middle">main</text>
+</g>
+<g class="func-node" data-node-id="helper" data-file-path="/p/a.c">
+<rect x="45" y="198" width="100" height="28">
+</rect>
+<text x="105" y="216" text-anchor="middle">helper</text>
+<g class="node-remove-button" data-node-id="helper">
+<rect x="53" y="206" width="12" height="12">
+</rect>
+<text x="59" y="212" text-anchor="middle" dominant-baseline="middle">×</text>
+</g>
+</g>
+<g class="func-node" data-node-id="deep" data-file-path="/p/b.c">
+<rect x="45" y="50" width="100" height="28">
+</rect>
+<text x="105" y="68" text-anchor="middle">deep</text>
+<g class="node-remove-button" data-node-id="deep">
+<rect x="53" y="58" width="12" height="12">
+</rect>
+<text x="59" y="64" text-anchor="middle" dominant-baseline="middle">×</text>
+</g>
+</g>
+<g class="edge" data-edge-id="helper->main" data-from="helper" data-to="main">
+<path d="M95,226 L95,251 Q95,256 95,261 L95,286" marker-end="url(#arrow)">
+</path>
+</g>
+<g class="edge" data-edge-id="deep->helper" data-from="deep" data-to="helper">
+<path d="M95,78 L95,103 Q95,108 95,113 L95,133 Q95,138 95,143 L95,163 Q95,168 95,173 L95,198" marker-end="url(#arrow)">
+</path>
+</g>
+</g>
