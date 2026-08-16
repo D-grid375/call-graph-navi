@@ -2,6 +2,16 @@
 
 All notable changes to this extension will be documented in this file.
 
+## 0.5.0
+- Add Undo and Redo functionality for the graph.
+    - Available when hiding or showing functions or files in the graph.
+    - Undo: Available via:
+        - Ctrl+z
+        - Click the Undo button in the top-left corner of the screen
+    - Redo: Available via:
+        - Ctrl+y
+        - Ctrl+Shift+z
+        - Click the Redo button in the top-left corner of the screen
 ## 0.4.0
 - Add a tab that displays graph files and functions in a tree view.
     - Display all files and functions, including hidden ones.
