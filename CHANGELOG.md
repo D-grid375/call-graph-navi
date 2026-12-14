@@ -2,6 +2,11 @@
 
 All notable changes to this extension will be documented in this file.
 
+## 0.5.1
+- Fix horizontal scrolling zooming in on the graph.
+    - Horizontal mouse wheel (tilt wheel) and sideways touchpad swipes now pan the graph left/right instead of always zooming in.
+    - Vertical mouse wheel continues to zoom as before.
+    - An option for alternative scroll/zoom controls (e.g. for touchpad users) is planned for a future release.
 ## 0.5.0
 - Add Undo and Redo functionality for the graph.
     - Available when hiding or showing functions or files in the graph.

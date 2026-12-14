@@ -2,7 +2,7 @@
   "name": "call-graph-navi",
   "displayName": "Call Graph Navi",
   "description": "Visualize and explore call graphs interactively in VS Code",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "publisher": "D-grid375",
   "license": "MIT",
   "icon": "images/icon.png",
