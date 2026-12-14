@@ -458,8 +458,55 @@ var WebviewManager = class _WebviewManager {
   }
 };
 
+// src/shared/version.ts
+function compareVersions(a, b) {
+  const pa = a.split(".").map(toNumber);
+  const pb = b.split(".").map(toNumber);
+  const len = Math.max(pa.length, pb.length);
+  for (let i = 0; i < len; i++) {
+    const diff = (pa[i] ?? 0) - (pb[i] ?? 0);
+    if (diff !== 0) {
+      return diff;
+    }
+  }
+  return 0;
+}
+function toNumber(part) {
+  const n = parseInt(part, 10);
+  return Number.isNaN(n) ? 0 : n;
+}
+function selectMigrations(migrations, prev, current) {
+  if (prev === void 0) {
+    return [];
+  }
+  return migrations.filter(
+    (m) => compareVersions(prev, m.version) < 0 && compareVersions(m.version, current) <= 0
+  ).sort((x, y) => compareVersions(x.version, y.version));
+}
+
+// src/versionMigration.ts
+var LAST_RUN_VERSION_KEY = "lastRunVersion";
+var MIGRATIONS = [];
+async function runVersionMigrations(context) {
+  try {
+    context.globalState.setKeysForSync([LAST_RUN_VERSION_KEY]);
+    const current = context.extension.packageJSON.version;
+    const prev = context.globalState.get(LAST_RUN_VERSION_KEY);
+    if (prev !== void 0 && compareVersions(prev, current) === 0) {
+      return;
+    }
+    for (const migration of selectMigrations(MIGRATIONS, prev, current)) {
+      await migration.run(prev, context);
+    }
+    await context.globalState.update(LAST_RUN_VERSION_KEY, current);
+  } catch (err) {
+    console.error("[CallGraphNavi] Version migration failed:", err);
+  }
+}
+
 // src/extension.ts
-function activate(context) {
+async function activate(context) {
+  await runVersionMigrations(context);
   const provider = new VSCodeAPIProvider();
   const webviewManager = new WebviewManager(
     context,

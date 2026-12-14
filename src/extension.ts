@@ -17,15 +17,20 @@ import { VSCodeAPIProvider } from './VSCodeAPIProvider';
 import { WebviewManager } from './WebviewManager';
 import { ExtensionOptions } from './shared/types';
 import type { RequestGraphFromNodeMessage } from './shared/webviewMessages';
+import { runVersionMigrations } from './versionMigration';
 
 /**
  * 拡張機能のエントリポイント。
+ * 起動バージョンの記録・移行処理を行った後、
  * Provider / Transformer / WebviewPanelManager を組み立て、
  * `CallGraphNavi.showOutgoing` / `CallGraphNavi.showIncoming` コマンドを登録する。
  *
  * @param context VS Code から渡される拡張機能コンテキスト（subscriptions に登録したものが自動 dispose される）
  */
-export function activate(context: vscode.ExtensionContext) {
+export async function activate(context: vscode.ExtensionContext) {
+  // 起動バージョンの記録と移行処理（設定の書き換え等を含みうるため、コマンド登録より先に完了させる）
+  await runVersionMigrations(context);
+
   const provider = new VSCodeAPIProvider();
   const webviewManager = new WebviewManager(
     context,

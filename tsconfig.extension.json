@@ -5,5 +5,5 @@
     "types": ["node", "vscode"],
     "outDir": "out"
   },
-  "include": ["src/extension.ts", "src/VSCodeAPIProvider.ts", "src/WebviewManager.ts", "src/shared/**/*"]
+  "include": ["src/extension.ts", "src/VSCodeAPIProvider.ts", "src/WebviewManager.ts", "src/versionMigration.ts", "src/shared/**/*"]
 }
