@@ -63,16 +63,44 @@ export function handleWindowMouseUp(): void {
 }
 
 /**
- * SVG 上での wheel ハンドラ（マウスホイールによるズーム）。
- * マウスカーソル位置を中心に `scale` を 0.9〜1.1 倍し、
- * ズーム倍率を [0.1, 5.0] にクランプした上で `x`/`y` を補正して、カーソル直下の点を固定する。
+ * SVG 上での wheel ハンドラ。
+ * - 横スクロール（`deltaX`）: 横パン
+ * - 縦スクロール（`deltaY`）: ズーム
  *
  * @param event DOM の `wheel` イベント
  */
 export function handleSvgWheel(event: WheelEvent): void {
   event.preventDefault();
 
-  const delta = event.deltaY > 0 ? 0.9 : 1.1;
+  if (event.deltaX !== 0) {
+    panBy(event.deltaX, 0);
+  }
+  if (event.deltaY !== 0) {
+    zoomAt(event, event.deltaY);
+  }
+}
+
+/**
+ * 表示をスクロール量だけパンする（スクロール方向にグラフ内容を送る）。
+ *
+ * @param dx 横方向のスクロール量（wheel の deltaX）
+ * @param dy 縦方向のスクロール量（wheel の deltaY）
+ */
+function panBy(dx: number, dy: number): void {
+  const t = getTransform();
+  setTransform({ x: t.x - dx, y: t.y - dy, scale: t.scale });
+}
+
+/**
+ * マウスカーソル位置を中心にズームする。
+ * `deltaY` の符号で `scale` を 0.9 / 1.1 倍し、ズーム倍率を [0.1, 5.0] にクランプした上で
+ * `x`/`y` を補正して、カーソル直下の点を固定する。
+ *
+ * @param event DOM の `wheel` イベント（カーソル位置の取得に使用）
+ * @param deltaY ズーム方向を決めるスクロール量（正 = 縮小、負 = 拡大）
+ */
+function zoomAt(event: WheelEvent, deltaY: number): void {
+  const delta = deltaY > 0 ? 0.9 : 1.1;
   const rect = svg.getBoundingClientRect();
   const mx = event.clientX - rect.left;
   const my = event.clientY - rect.top;

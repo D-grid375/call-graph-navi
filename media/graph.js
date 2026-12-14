@@ -1660,7 +1660,19 @@ Click: open source`;
   }
   function handleSvgWheel(event) {
     event.preventDefault();
-    const delta = event.deltaY > 0 ? 0.9 : 1.1;
+    if (event.deltaX !== 0) {
+      panBy(event.deltaX, 0);
+    }
+    if (event.deltaY !== 0) {
+      zoomAt(event, event.deltaY);
+    }
+  }
+  function panBy(dx, dy) {
+    const t = getTransform();
+    setTransform({ x: t.x - dx, y: t.y - dy, scale: t.scale });
+  }
+  function zoomAt(event, deltaY) {
+    const delta = deltaY > 0 ? 0.9 : 1.1;
     const rect = svg.getBoundingClientRect();
     const mx = event.clientX - rect.left;
     const my = event.clientY - rect.top;
